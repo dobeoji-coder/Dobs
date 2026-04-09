@@ -1,0 +1,10 @@
+import pandas as pd
+
+# Adjust path to your actual all_points.csv location
+big_csv = r"C:\Users\Lenovo\Documents\DOBE\joe\mulumba\output\all_points.csv"
+small_csv = r"C:\Users\Lenovo\Documents\GitHub\DTM_Processing_Portfolio\sample_output\sample_10000_points.csv"
+
+df_sample = pd.read_csv(big_csv, nrows=10000)
+df_sample.to_csv(small_csv, index=False)
+
+print("Sample CSV created (10,000 rows).")

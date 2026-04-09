@@ -1,0 +1,8 @@
+rasterio
+numpy
+pandas
+geopandas
+shapely
+simplekml
+scipy
+pyproj

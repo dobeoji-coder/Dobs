@@ -1,0 +1,20 @@
+# Large data files
+*.tif
+*.tiff
+*.csv
+*.pnt
+*.txt
+*.gpkg
+*.shp
+*.shx
+*.dbf
+*.grd
+*.kmz
+
+# Temporary folders
+temp_*/
+__pycache__/
+*.pyc
+
+# Output folders (if you don't want to upload them)
+output/
